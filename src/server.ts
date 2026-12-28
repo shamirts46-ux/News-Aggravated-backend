@@ -24,7 +24,7 @@ const authenticate = (req: express.Request, res: express.Response, next: express
   }
 };
 
-app.get('/api/v1/news/top-headlines', authenticate, async (req, res) => {
+app.get('/api/v1/news/top-headlines', async (req, res) => {
   const category = (req.query.category as string) || 'general';
   
   try {
